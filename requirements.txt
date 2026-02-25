@@ -1,0 +1,10 @@
+# Note: the instructions for installing pytorch can be found at https://pytorch.org/get-started/locally/
+# For example, for my system, I used the following command:
+# pip3 install torch torchvision --index-url https://download.pytorch.org/whl/rocm7.1
+pandas
+numpy
+sentence-transformers
+transformers
+scikit-learn
+tqdm
+matplotlib

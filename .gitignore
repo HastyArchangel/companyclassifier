@@ -1,0 +1,8 @@
+venv/
+output/
+
+*.npy
+__pycache__/
+*.pyc
+.env
+*.csv
